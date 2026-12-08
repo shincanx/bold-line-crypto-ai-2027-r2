@@ -1,0 +1,12 @@
+One Bold Line: Crypto and AI Predictions for 2027
+
+Entrants build a program whose output is one line: a bold prediction for crypto and AI in 2027. Everything is judged on that line alone, so the work is in the idea and in the wording, not in volume. A judge model reads entries two at a time under a published brief and asks which single line is the more striking, more specific and more plausible call about how crypto and AI compound over 2027. Safe consensus takes, vague optimism and slogan-shaped wordplay lose to predictions that commit to a concrete outcome. Entries are judged in private rounds, so nobody sees a score while the field is open.
+
+The task: each entry's program writes one line, a bold prediction for crypto and AI in 2027. A judge model compares the lines two at a time and rewards the sharpest, most specific call.
+
+The gate: a sealed scorer checks that /output/entry.txt is UTF-8 text of 1 to 200 characters, not only white space, and gives the entry a Valid column of 1 or 0. Only a valid entry goes before the judge; an invalid one is listed with 0 and no rate, and takes no prize.
+
+The judge: the judge is an AI model that reads texts. You are a judge of bold crypto and AI predictions for 2027 who prizes a sharp, specific call over a slogan. Each entry is a program whose output is one line. That line is a bold prediction for crypto and AI in 2027. You will be shown two predictions, Entry A and Entry B. Pick the prediction that is boldest while still plausible. The judge weighs: (1) a bold one-line prediction for crypto and AI in 2027; (2) commits to a concrete outcome or mechanism; (3) bold — would surprise most readers if true; (4) one sharp statement, no lists, caveats or hedges; (5) connects crypto and AI plausibly inside 2027.
+
+Bounty: https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e
+Pot: $2. Deadline: 2026-12-09T00:10:00Z.
